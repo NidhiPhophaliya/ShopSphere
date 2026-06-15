@@ -1,0 +1,12 @@
+{
+  "campaign_budget": 84000.0,
+  "cost_per_message": 2.0,
+  "max_customers_by_budget": 42000,
+  "customers_targeted": 42000,
+  "expected_campaign_revenue": 1021821749.7742597,
+  "campaign_cost": 84000.0,
+  "projected_roi_multiple": 12163.544640169759,
+  "avg_expected_value": 24329.089280339518,
+  "avg_response_probability": 0.14810352729922635,
+  "expected_conversion_count": 6220.348146567507
+}

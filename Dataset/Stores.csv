@@ -1,0 +1,251 @@
+Store_ID,Store_Type,City,State,Opening_Date,Floor_Area,Employee_Count,Monthly_Rent
+ST0001,High Street,Telangana City 1,Telangana,2025-11-29,2290.0,93,232986.0
+ST0002,High Street,Telangana City 1,Telangana,2022-08-08,8821.0,60,516953.0
+ST0003,Warehouse,Maharashtra City 1,Maharashtra,2024-09-09,3624.0,75,293475.0
+ST0004,High Street,Maharashtra City 3,Maharashtra,2025-11-11,20364.0,59,752370.0
+ST0005,High Street,Delhi City 3,Delhi,2018-03-28,6348.0,57,577555.0
+ST0006,High Street,Gujarat City 2,Gujarat,2022-03-07,5533.0,77,221934.0
+ST0007,High Street,Uttar Pradesh City 1,Uttar Pradesh,2018-10-06,7685.0,39,722514.0
+ST0008,High Street,Telangana City 3,Telangana,2016-11-10,6421.0,54,514510.0
+ST0009,High Street,Karnataka City 3,Karnataka,2023-02-23,7680.0,80,678938.0
+ST0010,Warehouse,Maharashtra City 2,Maharashtra,2017-12-30,2266.0,44,592967.0
+ST0011,Mall,Gujarat City 3,Gujarat,2018-05-10,3721.0,90,379174.0
+ST0012,High Street,Maharashtra City 3,Maharashtra,2015-12-18,3158.0,31,407566.0
+ST0013,High Street,Maharashtra City 1,Maharashtra,2020-03-03,3375.0,68,1141420.0
+ST0014,Mall,Karnataka City 3,Karnataka,2023-11-22,2830.0,13,391451.0
+ST0015,Warehouse,West Bengal City 2,West Bengal,2018-11-18,3974.0,86,535739.0
+ST0016,Mall,West Bengal City 3,West Bengal,2015-04-01,3500.0,62,561385.0
+ST0017,Warehouse,Maharashtra City 3,Maharashtra,2021-08-16,6267.0,24,1188703.0
+ST0018,Kiosk,Rajasthan City 2,Rajasthan,2017-01-14,3434.0,62,464443.0
+ST0019,Kiosk,Uttar Pradesh City 1,Uttar Pradesh,2014-11-04,4876.0,71,411788.0
+ST0020,Warehouse,Karnataka City 3,Karnataka,2014-08-19,1204.0,51,403117.0
+ST0021,High Street,Delhi City 1,Delhi,2018-04-07,6880.0,64,498039.0
+ST0022,Mall,Karnataka City 3,Karnataka,2024-01-02,3786.0,48,580873.0
+ST0023,High Street,Uttar Pradesh City 2,Uttar Pradesh,2021-04-29,2043.0,64,426764.0
+ST0024,Mall,Kerala City 2,Kerala,2022-04-05,6500.0,38,568054.0
+ST0025,Mall,Maharashtra City 1,Maharashtra,2022-12-08,4274.0,17,471467.0
+ST0026,Kiosk,Maharashtra City 1,Maharashtra,2022-09-21,10032.0,43,455709.0
+ST0027,Kiosk,West Bengal City 1,West Bengal,2014-04-12,5379.0,57,349824.0
+ST0028,High Street,Kerala City 2,Kerala,2022-12-22,3172.0,93,308329.0
+ST0029,Warehouse,Tamil Nadu City 3,Tamil Nadu,2022-01-23,14282.0,39,388309.0
+ST0030,High Street,West Bengal City 1,West Bengal,2017-03-28,5185.0,53,883528.0
+ST0031,Warehouse,Kerala City 3,Kerala,2015-02-12,3021.0,87,871714.0
+ST0032,Mall,Karnataka City 2,Karnataka,2025-10-12,4765.0,38,427663.0
+ST0033,Warehouse,Karnataka City 1,Karnataka,2025-02-21,2018.0,62,831388.0
+ST0034,Mall,Karnataka City 1,Karnataka,2022-10-15,12467.0,23,394377.0
+ST0035,Mall,Kerala City 3,Kerala,2024-03-10,2911.0,69,320086.0
+ST0036,Kiosk,Karnataka City 1,Karnataka,2014-05-22,5873.0,56,341315.0
+ST0037,Warehouse,Telangana City 1,Telangana,2016-01-13,3259.0,18,475744.0
+ST0038,Warehouse,Telangana City 2,Telangana,2019-04-26,6337.0,31,468357.0
+ST0039,Warehouse,West Bengal City 2,West Bengal,2024-10-13,14362.0,31,185406.0
+ST0040,Mall,West Bengal City 1,West Bengal,2016-10-19,1660.0,23,201514.0
+ST0041,Mall,Karnataka City 1,Karnataka,2019-01-05,2517.0,15,258665.0
+ST0042,Mall,Karnataka City 3,Karnataka,2015-01-11,2306.0,24,229926.0
+ST0043,High Street,Gujarat City 3,Gujarat,2016-09-25,5010.0,19,639836.0
+ST0044,Mall,Maharashtra City 3,Maharashtra,2015-05-23,14376.0,43,239761.0
+ST0045,Warehouse,Karnataka City 3,Karnataka,2024-10-12,2802.0,85,318600.0
+ST0046,Mall,Maharashtra City 1,Maharashtra,2022-05-15,5099.0,31,322399.0
+ST0047,High Street,Karnataka City 3,Karnataka,2016-06-26,3171.0,46,286879.0
+ST0048,Mall,Maharashtra City 1,Maharashtra,2016-01-14,2811.0,79,351494.0
+ST0049,Mall,Uttar Pradesh City 2,Uttar Pradesh,2025-02-18,3682.0,39,227851.0
+ST0050,Mall,Karnataka City 2,Karnataka,2018-05-19,3420.0,55,149571.0
+ST0051,Mall,Gujarat City 2,Gujarat,2017-11-13,5456.0,19,352430.0
+ST0052,Warehouse,Gujarat City 1,Gujarat,2017-12-31,8264.0,29,385926.0
+ST0053,High Street,Gujarat City 2,Gujarat,2018-02-12,6947.0,90,773750.0
+ST0054,Mall,Delhi City 2,Delhi,2021-10-16,1973.0,28,537622.0
+ST0055,Mall,Telangana City 3,Telangana,2020-12-14,1699.0,43,494381.0
+ST0056,Mall,Delhi City 1,Delhi,2019-12-06,4820.0,90,405806.0
+ST0057,Mall,Maharashtra City 2,Maharashtra,2020-08-17,4477.0,28,487965.0
+ST0058,Mall,Delhi City 1,Delhi,2014-12-10,5215.0,48,876667.0
+ST0059,Warehouse,Telangana City 3,Telangana,2018-08-06,3294.0,54,441199.0
+ST0060,High Street,Karnataka City 2,Karnataka,2020-04-10,1538.0,69,585320.0
+ST0061,Mall,Delhi City 3,Delhi,2021-10-10,3754.0,76,1059319.0
+ST0062,High Street,Maharashtra City 1,Maharashtra,2024-07-29,2276.0,88,580479.0
+ST0063,High Street,Tamil Nadu City 2,Tamil Nadu,2016-11-27,11591.0,83,436282.0
+ST0064,Mall,Karnataka City 2,Karnataka,2016-10-08,6459.0,29,475383.0
+ST0065,Warehouse,Telangana City 3,Telangana,2017-07-06,5642.0,80,784886.0
+ST0066,High Street,West Bengal City 1,West Bengal,2021-07-04,2600.0,79,294224.0
+ST0067,Kiosk,Maharashtra City 2,Maharashtra,2023-04-12,2158.0,38,482207.0
+ST0068,High Street,Uttar Pradesh City 1,Uttar Pradesh,2021-09-14,1868.0,90,514290.0
+ST0069,Kiosk,Tamil Nadu City 1,Tamil Nadu,2020-11-02,2848.0,26,1007066.0
+ST0070,Mall,Karnataka City 3,Karnataka,2021-04-09,4354.0,54,202483.0
+ST0071,Mall,Karnataka City 3,Karnataka,2022-11-06,2672.0,79,632314.0
+ST0072,High Street,Karnataka City 1,Karnataka,2021-04-10,2803.0,38,487689.0
+ST0073,Warehouse,Gujarat City 1,Gujarat,2023-01-19,3799.0,63,498389.0
+ST0074,Mall,Karnataka City 1,Karnataka,2018-10-09,3098.0,9,250212.0
+ST0075,Warehouse,West Bengal City 1,West Bengal,2020-07-27,5636.0,13,403081.0
+ST0076,Mall,Rajasthan City 1,Rajasthan,2020-04-28,9987.0,36,776334.0
+ST0077,High Street,Maharashtra City 3,Maharashtra,2020-05-24,3881.0,17,509991.0
+ST0078,High Street,Maharashtra City 1,Maharashtra,2016-05-03,4278.0,70,365243.0
+ST0079,High Street,Rajasthan City 3,Rajasthan,2021-11-01,10162.0,85,340723.0
+ST0080,Mall,Uttar Pradesh City 3,Uttar Pradesh,2019-07-07,4258.0,51,163190.0
+ST0081,Mall,Karnataka City 1,Karnataka,2014-07-24,5870.0,55,156324.0
+ST0082,High Street,Karnataka City 1,Karnataka,2020-04-07,3340.0,59,556679.0
+ST0083,Warehouse,Maharashtra City 2,Maharashtra,2021-10-30,8869.0,70,497179.0
+ST0084,Mall,Karnataka City 3,Karnataka,2015-12-04,3462.0,39,549488.0
+ST0085,High Street,Gujarat City 3,Gujarat,2022-11-04,1162.0,25,329908.0
+ST0086,Mall,Uttar Pradesh City 3,Uttar Pradesh,2025-07-05,3274.0,88,404349.0
+ST0087,High Street,Karnataka City 1,Karnataka,2023-12-08,1931.0,63,654094.0
+ST0088,Mall,Rajasthan City 1,Rajasthan,2023-05-02,5566.0,86,469504.0
+ST0089,High Street,Gujarat City 1,Gujarat,2018-02-20,6911.0,15,600574.0
+ST0090,Mall,Karnataka City 1,Karnataka,2019-05-19,5411.0,90,308216.0
+ST0091,High Street,Maharashtra City 1,Maharashtra,2020-10-25,8065.0,88,328260.0
+ST0092,Kiosk,Maharashtra City 2,Maharashtra,2019-04-25,2566.0,37,885275.0
+ST0093,Mall,Delhi City 2,Delhi,2022-07-17,2099.0,85,347567.0
+ST0094,Warehouse,Tamil Nadu City 1,Tamil Nadu,2025-04-01,8518.0,87,357189.0
+ST0095,High Street,Tamil Nadu City 2,Tamil Nadu,2017-10-11,2361.0,11,706406.0
+ST0096,High Street,Telangana City 3,Telangana,2023-01-22,5487.0,35,646545.0
+ST0097,Mall,Delhi City 3,Delhi,2019-10-15,4840.0,29,338602.0
+ST0098,Kiosk,Telangana City 1,Telangana,2014-06-30,5409.0,22,376081.0
+ST0099,High Street,Maharashtra City 1,Maharashtra,2023-01-18,2916.0,31,699744.0
+ST0100,Mall,Karnataka City 3,Karnataka,2019-10-20,4688.0,14,364182.0
+ST0101,Warehouse,Telangana City 1,Telangana,2020-03-26,5144.0,22,510811.0
+ST0102,Mall,Maharashtra City 2,Maharashtra,2017-12-25,9798.0,13,769181.0
+ST0103,Warehouse,Gujarat City 3,Gujarat,2015-04-13,2519.0,73,631698.0
+ST0104,Mall,Kerala City 2,Kerala,2016-10-01,1442.0,41,452225.0
+ST0105,Warehouse,Maharashtra City 1,Maharashtra,2014-07-09,6404.0,84,728775.0
+ST0106,Kiosk,West Bengal City 3,West Bengal,2023-06-02,3196.0,59,265080.0
+ST0107,Mall,Tamil Nadu City 2,Tamil Nadu,2021-08-27,6165.0,52,282193.0
+ST0108,High Street,Maharashtra City 3,Maharashtra,2018-10-24,4744.0,12,422416.0
+ST0109,Kiosk,Uttar Pradesh City 3,Uttar Pradesh,2017-06-17,1419.0,13,594868.0
+ST0110,High Street,Rajasthan City 1,Rajasthan,2021-12-26,6499.0,61,333770.0
+ST0111,Warehouse,Uttar Pradesh City 1,Uttar Pradesh,2020-03-22,5837.0,28,368947.0
+ST0112,High Street,Uttar Pradesh City 2,Uttar Pradesh,2020-11-08,4513.0,65,235163.0
+ST0113,High Street,Telangana City 1,Telangana,2016-02-23,10857.0,27,407316.0
+ST0114,High Street,Tamil Nadu City 1,Tamil Nadu,2016-09-05,5289.0,94,710674.0
+ST0115,Mall,Gujarat City 3,Gujarat,2016-01-10,2375.0,27,377520.0
+ST0116,Kiosk,Maharashtra City 2,Maharashtra,2015-01-31,4092.0,35,483470.0
+ST0117,High Street,Delhi City 2,Delhi,2014-03-14,5636.0,84,400807.0
+ST0118,Mall,Telangana City 2,Telangana,2022-10-23,2103.0,38,850677.0
+ST0119,Mall,Karnataka City 3,Karnataka,2018-05-18,3734.0,58,292134.0
+ST0120,Kiosk,Karnataka City 2,Karnataka,2023-11-23,3049.0,89,405015.0
+ST0121,Warehouse,Gujarat City 2,Gujarat,2023-12-05,3020.0,66,482101.0
+ST0122,Warehouse,Tamil Nadu City 1,Tamil Nadu,2016-02-05,2514.0,75,527548.0
+ST0123,Mall,West Bengal City 3,West Bengal,2018-01-31,2723.0,64,357733.0
+ST0124,Kiosk,Tamil Nadu City 3,Tamil Nadu,2019-02-09,2800.0,91,446171.0
+ST0125,Kiosk,Delhi City 3,Delhi,2016-06-21,4084.0,29,639884.0
+ST0126,Mall,West Bengal City 3,West Bengal,2018-05-23,3249.0,44,316703.0
+ST0127,Mall,Delhi City 2,Delhi,2017-01-20,9662.0,26,323452.0
+ST0128,High Street,Kerala City 2,Kerala,2022-03-03,3632.0,65,646118.0
+ST0129,Mall,Maharashtra City 1,Maharashtra,2024-07-17,3369.0,60,260135.0
+ST0130,Warehouse,Uttar Pradesh City 2,Uttar Pradesh,2024-03-19,5021.0,9,221100.0
+ST0131,Mall,Karnataka City 3,Karnataka,2023-08-25,15077.0,55,335100.0
+ST0132,Mall,Rajasthan City 2,Rajasthan,2021-10-29,2229.0,21,425167.0
+ST0133,Warehouse,Kerala City 2,Kerala,2015-12-21,4735.0,94,423361.0
+ST0134,High Street,Delhi City 2,Delhi,2021-11-18,2578.0,41,635845.0
+ST0135,High Street,Rajasthan City 3,Rajasthan,2023-08-16,3189.0,84,620741.0
+ST0136,High Street,Uttar Pradesh City 1,Uttar Pradesh,2019-04-11,3741.0,12,606446.0
+ST0137,Warehouse,Kerala City 3,Kerala,2023-04-09,4867.0,56,622987.0
+ST0138,Warehouse,Gujarat City 3,Gujarat,2022-11-20,1797.0,34,679210.0
+ST0139,Warehouse,Delhi City 2,Delhi,2019-11-11,7232.0,85,329619.0
+ST0140,Warehouse,Telangana City 2,Telangana,2025-03-15,5857.0,31,816701.0
+ST0141,High Street,Tamil Nadu City 1,Tamil Nadu,2017-01-22,3321.0,64,610614.0
+ST0142,Kiosk,Telangana City 3,Telangana,2018-08-16,3311.0,33,199464.0
+ST0143,Warehouse,Maharashtra City 2,Maharashtra,2019-05-31,3023.0,52,303964.0
+ST0144,Mall,Maharashtra City 2,Maharashtra,2025-05-24,3679.0,64,875332.0
+ST0145,Mall,Kerala City 2,Kerala,2020-09-11,6650.0,39,483614.0
+ST0146,Warehouse,Karnataka City 2,Karnataka,2014-10-18,2755.0,82,191986.0
+ST0147,Warehouse,Gujarat City 3,Gujarat,2015-07-18,4391.0,58,360695.0
+ST0148,High Street,Maharashtra City 2,Maharashtra,2020-06-13,2620.0,46,321013.0
+ST0149,Kiosk,Rajasthan City 1,Rajasthan,2014-07-07,2540.0,83,294687.0
+ST0150,Mall,West Bengal City 3,West Bengal,2020-03-28,2189.0,60,315070.0
+ST0151,High Street,Rajasthan City 1,Rajasthan,2016-01-14,4093.0,78,220868.0
+ST0152,Kiosk,Karnataka City 1,Karnataka,2021-04-28,7157.0,53,213826.0
+ST0153,Mall,Maharashtra City 2,Maharashtra,2018-05-25,6174.0,43,402417.0
+ST0154,High Street,Uttar Pradesh City 1,Uttar Pradesh,2021-07-24,6282.0,33,261195.0
+ST0155,Warehouse,Telangana City 1,Telangana,2018-10-06,4087.0,64,377672.0
+ST0156,Kiosk,Kerala City 2,Kerala,2022-12-17,3970.0,86,273530.0
+ST0157,High Street,Delhi City 2,Delhi,2018-02-24,6549.0,83,317253.0
+ST0158,Warehouse,Rajasthan City 3,Rajasthan,2017-03-22,11156.0,60,474249.0
+ST0159,High Street,Maharashtra City 3,Maharashtra,2020-02-17,2953.0,34,505600.0
+ST0160,High Street,Delhi City 2,Delhi,2017-07-27,2728.0,61,475059.0
+ST0161,Warehouse,Telangana City 2,Telangana,2017-11-15,9955.0,94,260227.0
+ST0162,Warehouse,Kerala City 1,Kerala,2023-10-18,7357.0,94,1394893.0
+ST0163,Warehouse,Karnataka City 2,Karnataka,2021-02-02,3043.0,60,370873.0
+ST0164,Warehouse,Tamil Nadu City 3,Tamil Nadu,2022-06-25,7110.0,20,224533.0
+ST0165,High Street,Rajasthan City 1,Rajasthan,2016-08-27,3829.0,76,357060.0
+ST0166,High Street,Telangana City 2,Telangana,2024-07-21,5113.0,37,335388.0
+ST0167,Mall,Rajasthan City 3,Rajasthan,2023-07-14,5907.0,46,815160.0
+ST0168,Warehouse,Tamil Nadu City 1,Tamil Nadu,2025-01-27,3199.0,35,579140.0
+ST0169,High Street,Maharashtra City 2,Maharashtra,2019-01-14,6618.0,21,428939.0
+ST0170,High Street,Maharashtra City 2,Maharashtra,2021-08-30,4082.0,20,1227923.0
+ST0171,Mall,West Bengal City 1,West Bengal,2016-01-21,3093.0,47,207586.0
+ST0172,High Street,Uttar Pradesh City 1,Uttar Pradesh,2021-07-14,6055.0,91,418586.0
+ST0173,High Street,Gujarat City 3,Gujarat,2024-07-13,6159.0,9,360931.0
+ST0174,Mall,Kerala City 2,Kerala,2021-04-24,3129.0,44,337875.0
+ST0175,Warehouse,Maharashtra City 2,Maharashtra,2014-08-19,3969.0,37,232378.0
+ST0176,Warehouse,Karnataka City 2,Karnataka,2016-07-31,4238.0,88,510416.0
+ST0177,Mall,Maharashtra City 3,Maharashtra,2023-07-11,3557.0,81,816338.0
+ST0178,Kiosk,Maharashtra City 2,Maharashtra,2016-08-31,3348.0,64,289472.0
+ST0179,High Street,Tamil Nadu City 3,Tamil Nadu,2014-10-30,3407.0,27,626535.0
+ST0180,Warehouse,Rajasthan City 1,Rajasthan,2024-06-07,6266.0,66,753596.0
+ST0181,Mall,Karnataka City 1,Karnataka,2023-09-14,6187.0,55,584476.0
+ST0182,Mall,Maharashtra City 1,Maharashtra,2015-07-13,6443.0,52,712046.0
+ST0183,Warehouse,Telangana City 3,Telangana,2019-03-25,4363.0,93,317741.0
+ST0184,Mall,Maharashtra City 2,Maharashtra,2024-06-08,4827.0,24,570119.0
+ST0185,Warehouse,Delhi City 1,Delhi,2023-06-13,2609.0,19,384620.0
+ST0186,Warehouse,Maharashtra City 2,Maharashtra,2014-01-04,5116.0,80,433154.0
+ST0187,High Street,Gujarat City 2,Gujarat,2017-04-22,3777.0,61,341245.0
+ST0188,Mall,Telangana City 2,Telangana,2021-03-21,3826.0,30,614212.0
+ST0189,Mall,Karnataka City 3,Karnataka,2018-11-21,5148.0,68,290415.0
+ST0190,High Street,Kerala City 3,Kerala,2023-05-16,3270.0,46,645432.0
+ST0191,Warehouse,Uttar Pradesh City 2,Uttar Pradesh,2018-02-24,3848.0,81,539736.0
+ST0192,High Street,Tamil Nadu City 1,Tamil Nadu,2018-06-17,3293.0,20,386503.0
+ST0193,High Street,Karnataka City 3,Karnataka,2015-07-12,4616.0,49,235536.0
+ST0194,High Street,Kerala City 1,Kerala,2015-02-27,7125.0,39,943455.0
+ST0195,High Street,Uttar Pradesh City 2,Uttar Pradesh,2016-04-17,4774.0,76,644981.0
+ST0196,Mall,Karnataka City 2,Karnataka,2017-01-26,3918.0,82,379199.0
+ST0197,Kiosk,Maharashtra City 1,Maharashtra,2021-09-01,5399.0,62,789315.0
+ST0198,High Street,Delhi City 3,Delhi,2022-09-10,5858.0,36,555120.0
+ST0199,Mall,Maharashtra City 1,Maharashtra,2021-09-05,4950.0,28,274616.0
+ST0200,Warehouse,West Bengal City 1,West Bengal,2020-10-02,4043.0,63,262082.0
+ST0201,Mall,Delhi City 2,Delhi,2014-11-19,3699.0,37,1158823.0
+ST0202,High Street,Uttar Pradesh City 3,Uttar Pradesh,2016-06-19,2646.0,33,540191.0
+ST0203,Mall,Telangana City 1,Telangana,2020-06-17,10548.0,59,266837.0
+ST0204,Kiosk,Delhi City 2,Delhi,2025-10-29,3329.0,48,512320.0
+ST0205,Warehouse,Telangana City 3,Telangana,2018-12-30,2664.0,35,436262.0
+ST0206,High Street,Telangana City 3,Telangana,2015-07-21,4592.0,17,511873.0
+ST0207,High Street,Gujarat City 3,Gujarat,2015-02-16,9847.0,23,241306.0
+ST0208,Mall,Karnataka City 2,Karnataka,2015-02-22,11789.0,18,704684.0
+ST0209,Mall,West Bengal City 2,West Bengal,2017-03-25,5107.0,50,324017.0
+ST0210,Mall,Tamil Nadu City 2,Tamil Nadu,2022-10-26,13761.0,47,521787.0
+ST0211,Mall,Telangana City 2,Telangana,2024-12-28,6107.0,68,464765.0
+ST0212,High Street,Uttar Pradesh City 1,Uttar Pradesh,2017-09-13,8030.0,40,179012.0
+ST0213,Kiosk,Kerala City 2,Kerala,2025-01-19,2122.0,85,497996.0
+ST0214,Mall,Telangana City 1,Telangana,2020-07-19,3119.0,91,377572.0
+ST0215,Mall,Tamil Nadu City 2,Tamil Nadu,2020-04-01,5346.0,91,507269.0
+ST0216,Kiosk,Maharashtra City 1,Maharashtra,2016-01-06,4415.0,42,402953.0
+ST0217,Warehouse,Karnataka City 3,Karnataka,2025-12-14,2161.0,39,409893.0
+ST0218,Kiosk,Maharashtra City 2,Maharashtra,2020-10-17,2189.0,37,297121.0
+ST0219,Warehouse,Kerala City 2,Kerala,2016-02-04,4562.0,30,529796.0
+ST0220,Warehouse,Maharashtra City 3,Maharashtra,2023-05-04,6542.0,27,275835.0
+ST0221,High Street,Gujarat City 2,Gujarat,2020-06-30,3640.0,61,328997.0
+ST0222,High Street,Maharashtra City 1,Maharashtra,2016-11-22,10573.0,78,393224.0
+ST0223,Mall,West Bengal City 1,West Bengal,2022-07-04,1820.0,23,417667.0
+ST0224,Warehouse,Karnataka City 1,Karnataka,2016-05-18,1942.0,71,622514.0
+ST0225,Kiosk,Karnataka City 1,Karnataka,2017-07-21,5742.0,67,391282.0
+ST0226,Kiosk,Telangana City 1,Telangana,2015-01-06,2678.0,27,382861.0
+ST0227,High Street,Maharashtra City 1,Maharashtra,2019-09-16,6352.0,35,198630.0
+ST0228,Warehouse,Gujarat City 1,Gujarat,2021-03-01,3233.0,24,490152.0
+ST0229,High Street,Delhi City 3,Delhi,2016-06-03,903.0,64,546104.0
+ST0230,Mall,Tamil Nadu City 3,Tamil Nadu,2021-12-18,5620.0,49,156201.0
+ST0231,Warehouse,Tamil Nadu City 1,Tamil Nadu,2014-12-08,3748.0,45,342420.0
+ST0232,Mall,Karnataka City 1,Karnataka,2014-09-13,4548.0,87,268790.0
+ST0233,Warehouse,Tamil Nadu City 1,Tamil Nadu,2015-09-21,3846.0,23,417858.0
+ST0234,Kiosk,Gujarat City 2,Gujarat,2020-02-23,5747.0,53,466079.0
+ST0235,Mall,Tamil Nadu City 1,Tamil Nadu,2025-07-09,3421.0,42,372545.0
+ST0236,Warehouse,Telangana City 3,Telangana,2022-02-26,7826.0,22,346006.0
+ST0237,Warehouse,Kerala City 2,Kerala,2021-10-07,7122.0,18,630035.0
+ST0238,Kiosk,Uttar Pradesh City 2,Uttar Pradesh,2020-11-20,9484.0,34,253500.0
+ST0239,Mall,Delhi City 2,Delhi,2021-11-29,7911.0,71,312383.0
+ST0240,Kiosk,Maharashtra City 1,Maharashtra,2017-08-24,10563.0,59,680354.0
+ST0241,Warehouse,Tamil Nadu City 3,Tamil Nadu,2015-01-20,9476.0,68,211293.0
+ST0242,High Street,Rajasthan City 3,Rajasthan,2025-03-15,3617.0,75,853818.0
+ST0243,Mall,Tamil Nadu City 2,Tamil Nadu,2017-01-21,6732.0,55,351656.0
+ST0244,Mall,Rajasthan City 1,Rajasthan,2019-10-13,5828.0,45,621382.0
+ST0245,Mall,Kerala City 3,Kerala,2015-08-26,2234.0,73,781063.0
+ST0246,Mall,Karnataka City 1,Karnataka,2014-08-22,1428.0,83,270737.0
+ST0247,Mall,Delhi City 2,Delhi,2024-05-18,8886.0,9,377722.0
+ST0248,Mall,Uttar Pradesh City 1,Uttar Pradesh,2024-11-25,1935.0,42,428819.0
+ST0249,Mall,Delhi City 3,Delhi,2015-06-27,3073.0,37,894458.0
+ST0250,Kiosk,Rajasthan City 3,Rajasthan,2019-07-20,3556.0,44,686375.0

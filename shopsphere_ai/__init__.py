@@ -1,0 +1,2 @@
+"""ShopSphere AI marketing pipeline."""
+

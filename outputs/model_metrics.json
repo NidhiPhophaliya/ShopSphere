@@ -1,0 +1,26 @@
+{
+  "rows": 50000,
+  "response_positive_rate": 0.12814,
+  "response_model": {
+    "auc_roc": 0.7580213481213559,
+    "auc_pr": 0.30574051664602536,
+    "precision_at_0_5": 0.5671641791044776,
+    "baseline_auc_roc": 0.7552819002601745,
+    "baseline_auc_pr": 0.3177198547041457
+  },
+  "value_model": {
+    "selected_model": "ridge_baseline",
+    "selected_rmse": 16320.70418073527,
+    "selected_mae": 10339.509277514991,
+    "gradient_boosting_rmse": 26644.78068067453,
+    "gradient_boosting_mae": 11123.460962902633,
+    "gradient_boosting_r2": 0.9802415136711389,
+    "baseline_rmse": 16320.70418073527,
+    "baseline_mae": 10339.509277514991,
+    "training_rows": 6407
+  },
+  "feature_counts": {
+    "numeric": 44,
+    "categorical": 11
+  }
+}
